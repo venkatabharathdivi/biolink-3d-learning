@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "BioLab" },
+      { name: "description", content: "Web Companion is a biology-focused educational app that generates 3D biological images and interactive quizzes." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "BioLab" },
+      { property: "og:description", content: "Web Companion is a biology-focused educational app that generates 3D biological images and interactive quizzes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "BioLab" },
+      { name: "twitter:description", content: "Web Companion is a biology-focused educational app that generates 3D biological images and interactive quizzes." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/03ebe0fe-0e06-46f5-a77d-6d180933e58e/id-preview-cdece57f--caea216c-ded6-431b-9472-d74c53b60576.lovable.app-1780982833112.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/03ebe0fe-0e06-46f5-a77d-6d180933e58e/id-preview-cdece57f--caea216c-ded6-431b-9472-d74c53b60576.lovable.app-1780982833112.png" },
     ],
     links: [
       {
