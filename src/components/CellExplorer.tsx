@@ -55,7 +55,7 @@ export function CellExplorer() {
         new THREE.SphereGeometry(o.size, 32, 32),
         new THREE.MeshPhongMaterial({ color: o.color, shininess: 80, emissive: o.color, emissiveIntensity: 0.2 })
       );
-      mesh.position.set(...o.pos);
+      mesh.position.set(o.pos[0], o.pos[1], o.pos[2]);
       mesh.userData = { name: o.name };
       scene.add(mesh);
       meshes.push({ mesh, data: o });
