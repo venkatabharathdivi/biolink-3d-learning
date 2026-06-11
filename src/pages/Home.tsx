@@ -179,7 +179,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-border mt-12 py-6 text-center text-xs text-muted-foreground">
-        BioLab · Built with Three.js + React · Interactive biology for visual learners
+        © 2026 BioLab · BioLink 3D Learning · Interactive Biology Education Platform
       </footer>
     </div>
   );
